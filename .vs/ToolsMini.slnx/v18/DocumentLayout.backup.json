@@ -1,7 +1,24 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Source\\ToolsMini\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{756C0AFB-5A0D-DA45-906D-1E3DD6BEC53A}|ChangeLanguageProjectVB\\ChangeLanguageProjectVB.csproj|d:\\source\\toolsmini\\changelanguageprojectvb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{756C0AFB-5A0D-DA45-906D-1E3DD6BEC53A}|ChangeLanguageProjectVB\\ChangeLanguageProjectVB.csproj|solutionrelative:changelanguageprojectvb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{756C0AFB-5A0D-DA45-906D-1E3DD6BEC53A}|ChangeLanguageProjectVB\\ChangeLanguageProjectVB.csproj|d:\\source\\toolsmini\\changelanguageprojectvb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{756C0AFB-5A0D-DA45-906D-1E3DD6BEC53A}|ChangeLanguageProjectVB\\ChangeLanguageProjectVB.csproj|solutionrelative:changelanguageprojectvb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6B38A81-9267-EAB7-6DF3-803A8499D07B}|ScannerImg\\ScannerImg.csproj|d:\\source\\toolsmini\\scannerimg\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E6B38A81-9267-EAB7-6DF3-803A8499D07B}|ScannerImg\\ScannerImg.csproj|solutionrelative:scannerimg\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6B38A81-9267-EAB7-6DF3-803A8499D07B}|ScannerImg\\ScannerImg.csproj|d:\\source\\toolsmini\\scannerimg\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6B38A81-9267-EAB7-6DF3-803A8499D07B}|ScannerImg\\ScannerImg.csproj|solutionrelative:scannerimg\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +43,56 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Source\\ToolsMini\\ScannerImg\\Form1.cs",
+              "RelativeDocumentMoniker": "ScannerImg\\Form1.cs",
+              "ToolTip": "D:\\Source\\ToolsMini\\ScannerImg\\Form1.cs",
+              "RelativeToolTip": "ScannerImg\\Form1.cs",
+              "ViewState": "AgIAAAABAAAAAAAAAAAUwCABAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:46:35.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Source\\ToolsMini\\ScannerImg\\Form1.cs",
+              "RelativeDocumentMoniker": "ScannerImg\\Form1.cs",
+              "ToolTip": "D:\\Source\\ToolsMini\\ScannerImg\\Form1.cs [Design]",
+              "RelativeToolTip": "ScannerImg\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:46:24.497Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Source\\ToolsMini\\ChangeLanguageProjectVB\\Form1.cs",
+              "RelativeDocumentMoniker": "ChangeLanguageProjectVB\\Form1.cs",
+              "ToolTip": "D:\\Source\\ToolsMini\\ChangeLanguageProjectVB\\Form1.cs",
+              "RelativeToolTip": "ChangeLanguageProjectVB\\Form1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:46:11.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Source\\ToolsMini\\ChangeLanguageProjectVB\\Form1.cs",
+              "RelativeDocumentMoniker": "ChangeLanguageProjectVB\\Form1.cs",
+              "ToolTip": "D:\\Source\\ToolsMini\\ChangeLanguageProjectVB\\Form1.cs [Design]",
+              "RelativeToolTip": "ChangeLanguageProjectVB\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:44:46.93Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }

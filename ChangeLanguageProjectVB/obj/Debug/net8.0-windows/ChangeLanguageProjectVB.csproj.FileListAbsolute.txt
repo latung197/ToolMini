@@ -1,0 +1,17 @@
+D:\Source\ToolsMini\ChangeLanguageProjectVB\bin\Debug\net8.0-windows\ChangeLanguageProjectVB.exe
+D:\Source\ToolsMini\ChangeLanguageProjectVB\bin\Debug\net8.0-windows\ChangeLanguageProjectVB.deps.json
+D:\Source\ToolsMini\ChangeLanguageProjectVB\bin\Debug\net8.0-windows\ChangeLanguageProjectVB.runtimeconfig.json
+D:\Source\ToolsMini\ChangeLanguageProjectVB\bin\Debug\net8.0-windows\ChangeLanguageProjectVB.dll
+D:\Source\ToolsMini\ChangeLanguageProjectVB\bin\Debug\net8.0-windows\ChangeLanguageProjectVB.pdb
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.Form1.resources
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.csproj.GenerateResource.cache
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.GeneratedMSBuildEditorConfig.editorconfig
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.AssemblyInfoInputs.cache
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.AssemblyInfo.cs
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.csproj.CoreCompileInputs.cache
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.sourcelink.json
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.dll
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\refint\ChangeLanguageProjectVB.dll
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.pdb
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ChangeLanguageProjectVB.genruntimeconfig.cache
+D:\Source\ToolsMini\ChangeLanguageProjectVB\obj\Debug\net8.0-windows\ref\ChangeLanguageProjectVB.dll

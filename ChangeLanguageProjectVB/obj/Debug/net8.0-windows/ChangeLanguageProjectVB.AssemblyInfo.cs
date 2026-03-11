@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChangeLanguageProjectVB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d21727466b4cbd8602314c2ca6b532954ab2f95")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChangeLanguageProjectVB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChangeLanguageProjectVB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

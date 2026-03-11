@@ -28,12 +28,45 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            btnExport = new Button();
+            btnImPort = new Button();
+            SuspendLayout();
+            // 
+            // btnExport
+            // 
+            btnExport.Location = new Point(71, 332);
+            btnExport.Name = "btnExport";
+            btnExport.Size = new Size(75, 23);
+            btnExport.TabIndex = 0;
+            btnExport.Text = "Export";
+            btnExport.UseVisualStyleBackColor = true;
+            btnExport.Click += btnExport_Click;
+            // 
+            // btnImPort
+            // 
+            btnImPort.Location = new Point(199, 332);
+            btnImPort.Name = "btnImPort";
+            btnImPort.Size = new Size(75, 23);
+            btnImPort.TabIndex = 1;
+            btnImPort.Text = "Import";
+            btnImPort.UseVisualStyleBackColor = true;
+            btnImPort.Click += btnImPort_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnImPort);
+            Controls.Add(btnExport);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button btnExport;
+        private Button btnImPort;
     }
 }

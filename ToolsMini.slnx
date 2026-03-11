@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ChangeLanguageProjectVB/ChangeLanguageProjectVB.csproj" />
   <Project Path="ConverPDFtoWord/ConverPDFtoWord.csproj" />
   <Project Path="ScannerImg/ScannerImg.csproj" />
 </Solution>
